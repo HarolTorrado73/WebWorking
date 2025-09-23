@@ -4,13 +4,13 @@ body {
   background-color: #f2f0f0;
 }
 
-.secondary-title {
+.secondary-title {  /*para class el selector es .*/
   color: #2c3e50;
   border-bottom: 2px solid #3498db;
   padding-bottom: 5px;
 }
 
-#unique-title {
+#unique-title { /*para id el selector es #*/
   color: #e74c3c;
   font-size: 24px;
   text-transform: uppercase;
@@ -25,7 +25,7 @@ body {
   font-size: 18px;
 }
 
-.container div p {
+.container div p { /*selector de descendiente en este caso es p*/
   color: yellow;
 }
 
@@ -43,12 +43,19 @@ input[type="password"] {
   margin: 5px;
 }
 
-.link:hover {
+.link:hover { /*pseudo-clase es el signo :*/
   color: #2980b9;
   text-decoration: underline;
 }
 
-/* Ejemplos:
+/*a:visited {  si ya se visitó el link
+        color: green;
+    }
+    a:active {  cuando se está clickeando el link en ese momento
+    color: purple;
+    }*/
+
+/* Ejemplos: especificidad
    - p                     = 0-0-0-1 (1 punto)
    - .texto                = 0-0-1-0 (10 puntos)  
    - #titulo               = 0-1-0-0 (100 puntos)
